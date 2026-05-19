@@ -9,7 +9,7 @@ def check_weather(temperature_celsius):
     elif temperature_fahrenheit < 50:
         print(f"It's cold outside {temperature_fahrenheit}!")
     else:
-        print(f"The weather is moderate {temperature_fahrenheit}!")
+        print(f"The weather is  moderate {temperature_fahrenheit}!")
         return temperature_fahrenheit;
 
 check_weather(35)  # Example usage
